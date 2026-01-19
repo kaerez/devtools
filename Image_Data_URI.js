@@ -1,4 +1,4 @@
-// Image_Data_URI.js
+// Image_Data_URI.js was dataurl.js
 // https://github.com/bgrins/devtools-snippets
 // Print out data URLs for all images / canvases on the page.
 
